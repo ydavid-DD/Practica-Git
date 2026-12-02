@@ -13,3 +13,11 @@ gitcreds_set()
 
 library(usethis)
 use_github()
+
+
+
+
+
+#crear un repositorio en github
+
+use_github()
